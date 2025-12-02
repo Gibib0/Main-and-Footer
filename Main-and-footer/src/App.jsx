@@ -15,7 +15,16 @@ class App extends Component {
 
   state = {
     count: 0,
-    movies: ['Gladiator', 'Harry Potter', 'LOTR']
+    movies: ['Gladiator', 'Harry Potter', 'LOTR'],
+    movieInfo: {
+      title: 'Glfdiator',
+      plot: 'Lorem ipsum dolor sit amet',
+      actors: ['actor1', 'actor2', 'actor3'],
+      country: 'USA',
+      studio: 'Universal Pictures',
+      genre: 'Historical drama',
+      year: 2000,
+    }
   }
 
   render() {
